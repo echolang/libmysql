@@ -13,7 +13,7 @@ The namespace is `mysql`. Echo sees it as soon as the module loads.
 From your project directory:
 
 ```bash
-epm add echolang/libmysql --git https://github.com/echolang/libmysql --range ^0.1
+epm add echolang/libmysql
 ```
 
 That writes a `#[requires:]` line and vendors the sources. libtcp and libcrypto come along as requires. There is no C of its own.

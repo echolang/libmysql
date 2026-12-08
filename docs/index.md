@@ -57,7 +57,7 @@ $db->close();
 That `guard` is the error handling. Omit `else` and the crash hook stops. Write `else` when you recover, match on the [reason](/guide/errors), or name the failure. [Getting started](/guide/) builds from there.
 
 ```bash
-epm add echolang/libmysql --git https://github.com/echolang/libmysql --range ^0.1
+epm add echolang/libmysql
 ```
 
 It's all Echo. libtcp and libcrypto come along as requires. There is no C of its own.

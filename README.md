@@ -18,7 +18,7 @@ The [guide](https://echolang.github.io/libmysql/guide/) is the same walk with mo
 From your project directory:
 
 ```bash
-epm add echolang/libmysql --git https://github.com/echolang/libmysql --range ^0.1
+epm add echolang/libmysql
 ```
 
 That writes a `#[requires:]` line and vendors the sources. libtcp and libcrypto come along as requires. Echo sees the `mysql` namespace as soon as the module loads. There is no C of its own.
