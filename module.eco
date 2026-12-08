@@ -13,8 +13,8 @@
 #[epm::license: "MIT"]
 #[epm::description: "a mysql client for echolang, written in echo over libtcp"]
 
-#[requires: "echolang/libtcp" { version: "^0.2", source: git "https://github.com/echolang/libtcp" }]
-#[requires: "echolang/libcrypto" { version: "^0.3", source: git "https://github.com/echolang/libcrypto" }]
+#[requires: "echolang/libtcp" { version: "^0.2" }]
+#[requires: "echolang/libcrypto" { version: "^0.3" }]
 
 #[sources: ["src/*.eco", "src/protocol/*.eco", "src/auth/*.eco"]]
 
